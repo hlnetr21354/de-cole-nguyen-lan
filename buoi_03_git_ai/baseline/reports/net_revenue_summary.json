@@ -1,0 +1,42 @@
+{
+  "input_order_rows": 50000,
+  "duplicate_order_rows_removed": 1200,
+  "deduplicated_order_count": 48800,
+  "quarantined_order_count": 5933,
+  "valid_paid_order_count": 26584,
+  "net_revenue_vnd": 71351180650,
+  "anomaly_counts": {
+    "AMOUNT_MISMATCH": 258,
+    "DOUBLE_CHARGE": 117,
+    "MISSING_PAYMENT": 217
+  },
+  "invalid_payment_event_count": 18,
+  "net_revenue_by_channel_vnd": {
+    "APP_ANDROID": 14414032350,
+    "APP_IOS": 13712518000,
+    "SHOPEE": 14820777400,
+    "TIKTOK": 14364935400,
+    "WEB": 14038917500
+  },
+  "net_revenue_by_category_vnd": {
+    "Beauty": 9785203600,
+    "Books": 11828063500,
+    "Electronics": 11754388550,
+    "Fashion": 10862269000,
+    "Groceries": 9844314300,
+    "Home & Living": 8487868750,
+    "Sports": 8789072950
+  },
+  "net_revenue_by_city_vnd": {
+    "Binh Duong": 10217504650,
+    "Can Tho": 10293233500,
+    "Da Nang": 10894006800,
+    "Dong Nai": 10187411700,
+    "Ha Noi": 8567322750,
+    "Hai Phong": 10380272400,
+    "Hanoi": 590445800,
+    "Hcm": 666799900,
+    "Ho Chi Minh": 557979250,
+    "Tp Hcm": 8996203900
+  }
+}
