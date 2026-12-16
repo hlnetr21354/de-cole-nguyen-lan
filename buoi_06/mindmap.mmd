@@ -1,0 +1,85 @@
+flowchart TD
+    A["B6: CẤU TRÚC DỮ LIỆU VÀ GIẢI THUẬT"]
+
+    A --> B["1. KỸ THUẬT GIẢI THUẬT QUAN TRỌNG"]
+    A --> C["2. TỐI ƯU BỘ NHỚ"]
+
+    %% 1. KỸ THUẬT GIẢI THUẬT
+
+    B --> B2["Hash Map và Hash Set"]
+    B2 --> B21["Khái niệm: Cấu trúc lưu trữ bằng bảng băm"]
+    B2 --> B22["Hash Map = dict: Lưu cặp key-value"]
+    B2 --> B23["Hash Set = set: Lưu phần tử duy nhất"]
+    B2 --> B24["Tác dụng: Tra cứu nhanh O(1) trung bình"]
+    B2 --> B25["Ứng dụng: Đếm tần suất, lọc trùng"]
+    B2 --> B26["Hash Join: Nối hai bảng bằng key"]
+    B26 --> B261["Cách làm: Dùng dict lưu dữ liệu theo key"]
+    B26 --> B262["Tác dụng: Tăng tốc độ đối chiếu và kết nối dữ liệu"]
+
+    B --> B3["Heap và Priority Queue"]
+    B3 --> B31["Khái niệm: Cấu trúc cây ưu tiên"]
+    B3 --> B32["Python: heapq"]
+    B3 --> B33["Min-Heap: Phần tử nhỏ nhất ở gốc"]
+    B3 --> B34["Tác dụng: Lấy phần tử ưu tiên nhanh"]
+    B3 --> B35["Top-K: Tìm K phần tử lớn nhất/nhỏ nhất"]
+    B3 --> B36["heapq.merge: Gộp nhiều danh sách đã sắp xếp"]
+    
+    B --> B4["Sorting"]
+    B4 --> B41["Khái niệm: Sắp xếp dữ liệu theo thứ tự"]
+    B4 --> B42["sorted(): Trả về list mới"]
+    B4 --> B43["sort(): Sắp xếp trực tiếp list"]
+    B4 --> B44["Timsort: Thuật toán sắp xếp của Python"]
+    B4 --> B45["Tác dụng: Dễ tìm kiếm, so sánh và phân tích"]
+    B4 --> B46["Nhiều tiêu chí: Sắp xếp theo nhiều key"]
+    B4 --> B47["Thứ tự: Tăng dần hoặc giảm dần"]
+
+    B --> B5["Two Pointers"]
+    B5 --> B51["Khái niệm: Dùng hai con trỏ i và j"]
+    B5 --> B52["Dữ liệu thường cần được sắp xếp"]
+    B5 --> B53["Tác dụng: Giảm vòng lặp lồng nhau"]
+    B5 --> B54["Ứng dụng: Tìm cặp giá trị thỏa điều kiện"]
+    B5 --> B55["Ứng dụng: Đối soát hai danh sách"]
+
+    B --> B6["Sliding Window"]
+    B6 --> B61["Khái niệm: Duy trì một cửa sổ trên dữ liệu"]
+    B6 --> B62["Cửa sổ cố định: Kích thước không đổi"]
+    B6 --> B63["Cửa sổ co giãn: Tăng hoặc giảm kích thước"]
+    B6 --> B64["Tác dụng: Xử lý đoạn dữ liệu liên tiếp hiệu quả"]
+    B6 --> B65["Ứng dụng: Tính tổng, trung bình, tìm đoạn thỏa điều kiện"]
+
+    B --> B7["Merge Intervals"]
+    B7 --> B71["Khái niệm: Gộp các khoảng thời gian hoặc giá trị"]
+    B7 --> B72["Cách làm: Sắp xếp theo điểm bắt đầu"]
+    B7 --> B73["Tác dụng: Gộp các khoảng chồng lấn"]
+    B7 --> B74["Ứng dụng: Tránh tính trùng thời gian và phạm vi"]
+
+    %% 2. TỐI ƯU BỘ NHỚ
+
+    C --> C1["Generator và yield"]
+    C1 --> C11["Khái niệm: Sinh dữ liệu từng phần tử"]
+    C1 --> C12["yield: Trả kết quả và lưu trạng thái"]
+    C1 --> C13["Lazy Evaluation: Chỉ tính khi cần"]
+    C1 --> C14["Pipeline: Nguồn → Lọc → Biến đổi"]
+    C1 --> C15["Tác dụng: Giảm dữ liệu lưu đồng thời trong RAM"]
+    C1 --> C16["Bộ nhớ: O(1) phụ trợ nếu xử lý tuần tự"]
+
+    C --> C2["Chunking"]
+    C2 --> C21["Khái niệm: Chia dữ liệu thành từng lô"]
+    C2 --> C22["Batch Size B: Số phần tử mỗi lô"]
+    C2 --> C23["Cách làm: Đọc → Xử lý → Ghi từng batch"]
+    C2 --> C24["Tác dụng: Tránh nạp toàn bộ dữ liệu vào RAM"]
+    C2 --> C25["Bộ nhớ: O(B) nếu xử lý từng lô"]
+
+    C --> C3["Đo lường bộ nhớ"]
+    C3 --> C31["Khái niệm: Kiểm tra lượng RAM chương trình sử dụng"]
+    C3 --> C32["sys.getsizeof(): Đo kích thước trực tiếp của object"]
+    C3 --> C33["Lưu ý: Không tính toàn bộ object lồng nhau"]
+    C3 --> C34["tracemalloc: Theo dõi cấp phát bộ nhớ Python"]
+    C3 --> C35["Peak RAM: Lượng bộ nhớ sử dụng cao nhất"]
+    C3 --> C36["Tác dụng: Phát hiện và tối ưu điểm tốn RAM"]
+
+    C --> C4["So sánh bộ nhớ"]
+    C4 --> C41["List: O(N) - Lưu toàn bộ phần tử"]
+    C4 --> C42["Generator: O(1) - Sinh từng phần tử"]
+    C4 --> C43["Chunking: O(B) - Lưu từng batch"]
+    C4 --> C44["Tác dụng: Chọn phương pháp phù hợp quy mô dữ liệu"]
